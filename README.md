@@ -12,12 +12,13 @@ python -m venv .venv
 source .venv/bin/activate
 
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run mailformatter.py
 
 # Usage
 
 ## Paste raw notes (Markdown or any text)
 
 ##  Select audience: junior/peer/lead/management/cross_team
+
 
 ## Copy result into Thunderbird (Ctrl+Shift+V)
